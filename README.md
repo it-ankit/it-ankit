@@ -1,7 +1,8 @@
 <div align="center">
 
-<!-- Animated Waving Gradient Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,45:0F172A,80:1E3A8A,100:00D2FF&height=210&section=header&text=Ankit%20Kumar&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=DevSecOps%20Engineer%20%7C%20Cloud%20Solutions%20Architect&descSize=19&descAlignY=62&animation=twinkling" width="100%" alt="Ankit Kumar Header Banner" />
+<!-- Gen-Z Cyber Bento Hero Banner -->
+<img src="./assets/hero-banner.svg" width="100%" alt="Ankit Kumar — DevSecOps Engineer & Cloud Solutions Architect" />
+<br/><br/>
 
 <!-- Dual Animated Typing SVGs -->
 <a href="https://github.com/it-ankit">
@@ -300,7 +301,7 @@ graph TD
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=it-ankit&theme=tokyonight&utcOffset=5.5" height="165" alt="Productive Time" />
 </p>
 
-<!-- Animated Waving Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D2FF,45:1E3A8A,80:0F172A,100:0A1120&height=110&section=footer" width="100%" alt="Footer Banner" />
+<!-- Gen-Z Cyber Bento Footer -->
+<img src="./assets/footer-banner.svg" width="100%" alt="Ankit Kumar Footer Banner" />
 
 </div>
