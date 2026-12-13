@@ -1,15 +1,15 @@
 <div align="center">
 
 <!-- Animated Waving Gradient Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,45:0F172A,80:1E3A8A,100:00D2FF&height=210&section=header&text=Ankit%20Kumar&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=DevSecOps%20Engineer%20%26%20Cloud%20Solutions%20Architect&descSize=19&descAlignY=62&descColor=A78BFA&animation=twinkling&font=Outfit" width="100%" alt="Ankit Kumar Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,45:0F172A,80:1E3A8A,100:00D2FF&height=210&section=header&text=Ankit%20Kumar&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=DevSecOps%20Engineer%20%7C%20Cloud%20Solutions%20Architect&descSize=19&descAlignY=62&animation=twinkling" width="100%" alt="Ankit Kumar Header Banner" />
 
 <!-- Dual Animated Typing SVGs -->
 <a href="https://github.com/it-ankit">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=23&duration=3000&pause=900&color=00D2FF&center=true&vCenter=true&width=820&lines=DevSecOps+Engineer+%26+Cloud+Solutions+Architect;Azure+Enterprise+Landing+Zone+%26+Terraform+IaC+Lead;Zero-Trust+Network+Micro-Segmentation+%26+CI%2FCD+Architect;FinOps+Automation+%26+Production+Observability+Specialist" alt="Role Titles Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&duration=3000&pause=900&color=00D2FF&center=true&vCenter=true&width=900&lines=DevSecOps+Engineer+%7C+Cloud+Solutions+Architect;Azure+Enterprise+Landing+Zone+%26+Terraform+IaC+Lead;Zero-Trust+Network+Micro-Segmentation+%26+CI%2FCD+Architect;FinOps+Automation+%26+Production+Observability+Specialist" alt="Role Titles Typing Animation" />
 </a>
 <br/>
 <a href="https://github.com/it-ankit">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1000&color=A78BFA&center=true&vCenter=true&width=860&lines=10.0.0.0%2F16+Multi-Tier+Azure+VNets+%7C+NSG+Least-Privilege+%7C+PostgreSQL+scram-sha-256;Reusable+GitHub+Actions+%7C+tfsec+%2B+Checkov+%2B+Infracost+%7C+OIDC+Zero-Secret+Deploys;Azure+CAF+Governance+%7C+6R+Migration+Blueprints+%7C+KQL+%26+Policy-as-Code" alt="Architecture Focus Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1000&color=A78BFA&center=true&vCenter=true&width=920&lines=10.0.0.0%2F16+Multi-Tier+Azure+VNets+%7C+NSG+Least-Privilege+%7C+PostgreSQL+scram-sha-256;Reusable+GitHub+Actions+%7C+tfsec+%2B+Checkov+%2B+Infracost+%7C+OIDC+Zero-Secret+Deploys;Azure+CAF+Governance+%7C+6R+Migration+Blueprints+%7C+KQL+%26+Policy-as-Code" alt="Architecture Focus Typing Animation" />
 </a>
 
 <br/><br/>
@@ -276,10 +276,10 @@ graph TD
 
 <div align="center">
 
-<!-- GitHub Profile Trophies -->
+<!-- GitHub Profile Summary & Contribution Activity -->
 <p>
   <a href="https://github.com/it-ankit">
-    <img src="https://github-profile-trophy.vercel.app/?username=it-ankit&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=6" alt="GitHub Trophies" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=it-ankit&theme=tokyonight" width="100%" alt="GitHub Profile Details and Contribution Graph" />
   </a>
 </p>
 
@@ -294,9 +294,10 @@ graph TD
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=it-ankit&theme=tokyonight&background=0A1120&border=1E293B&ring=00D2FF&fire=A78BFA&currStreakLabel=00D2FF" alt="GitHub Streak" />
 </p>
 
-<!-- GitHub Activity Graph -->
+<!-- Productive Time & Summary Stats -->
 <p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=it-ankit&theme=tokyo-night&bg_color=0A1120&color=00D2FF&line=A78BFA&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=it-ankit&theme=tokyonight" height="165" alt="GitHub Summary Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=it-ankit&theme=tokyonight&utcOffset=5.5" height="165" alt="Productive Time" />
 </p>
 
 <!-- Animated Waving Footer -->
