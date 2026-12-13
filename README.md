@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Animated Waving Gradient Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,45:0F172A,80:1E3A8A,100:00D2FF&height=210&section=header&text=Ankit%20Kumar&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=Senior%20DevSecOps%20Engineer%20%26%20Cloud%20Solutions%20Architect&descSize=19&descAlignY=62&descColor=A78BFA&animation=twinkling&font=Outfit" width="100%" alt="Ankit Kumar Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,45:0F172A,80:1E3A8A,100:00D2FF&height=210&section=header&text=Ankit%20Kumar&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=DevSecOps%20Engineer%20%26%20Cloud%20Solutions%20Architect&descSize=19&descAlignY=62&descColor=A78BFA&animation=twinkling&font=Outfit" width="100%" alt="Ankit Kumar Header Banner" />
 
 <!-- Dual Animated Typing SVGs -->
 <a href="https://github.com/it-ankit">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=23&duration=3000&pause=900&color=00D2FF&center=true&vCenter=true&width=820&lines=Senior+DevSecOps+Engineer+%26+Cloud+Solutions+Architect;Azure+Enterprise+Landing+Zone+%26+Terraform+IaC+Lead;Zero-Trust+Network+Micro-Segmentation+%26+CI%2FCD+Architect;FinOps+Automation+%26+Production+Observability+Specialist" alt="Role Titles Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=23&duration=3000&pause=900&color=00D2FF&center=true&vCenter=true&width=820&lines=DevSecOps+Engineer+%26+Cloud+Solutions+Architect;Azure+Enterprise+Landing+Zone+%26+Terraform+IaC+Lead;Zero-Trust+Network+Micro-Segmentation+%26+CI%2FCD+Architect;FinOps+Automation+%26+Production+Observability+Specialist" alt="Role Titles Typing Animation" />
 </a>
 <br/>
 <a href="https://github.com/it-ankit">
